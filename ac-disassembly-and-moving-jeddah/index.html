@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Google Analytics 4 + call/WhatsApp click tracking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-926DDSDZX2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-926DDSDZX2');
+    </script>
+    <script src="/assets/js/track.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -80,22 +89,12 @@
             "worstRating": "1",
             "ratingCount": "196"
         },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Saturday",
-                    "Sunday",
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday"
-                ],
-                "opens": "00:00",
-                "closes": "23:59"
-            }
-        ],
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
         "knowsAbout": [
             "فك وتركيب مكيفات سبليت وشباك ودولابي بجدة",
             "حبس غاز الفريون Pump Down باحترافية كاملة",
@@ -125,7 +124,7 @@
             "@type": "City",
             "name": "جدة"
         },
-        "description": "خدمات متكاملة لفك، نقل، تركيب، غسيل، وشحن فريون مكيفات الهواء في جدة بواسطة فنيين خبراء مع الحفاظ التام على شحنة الفريون وعناية فائقة وتعهد بالسلامةالتركيب المحكم.",
+        "description": "خدمات متكاملة لفك، نقل، تركيب، غسيل، وشحن فريون مكيفات الهواء في جدة بواسطة فنيين خبراء مع الحفاظ التام على شحنة الفريون وضمان التركيب المحكم.",
         "offers": {
             "@type": "Offer",
             "priceCurrency": "SAR",
@@ -189,7 +188,7 @@
             {
                 "@type": "HowToStep",
                 "name": "التركيب الهيدروليكي وضبط الميول في الموقع الجديد",
-                "text": "تثبيت الحامل الجداري بميزان ماء لعناية فائقة وتعهد بالسلامةانسياب ماء الصرف، وتوصيل مواسير النحاس وعمل الفلير بدقة."
+                "text": "تثبيت الحامل الجداري بميزان ماء لضمان انسياب ماء الصرف، وتوصيل مواسير النحاس وعمل الفلير بدقة."
             },
             {
                 "@type": "HowToStep",
@@ -248,10 +247,10 @@
             },
             {
                 "@type": "Question",
-                "name": "ما العناية فائقة وتعهد بالسلامةالذي تقدمونه بعد إعادة تركيب المكيف؟",
+                "name": "ما الضمان الذي تقدمونه بعد إعادة تركيب المكيف؟",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "نمنح عملاءنا ضماناً رسمياً معتمداً على سلامة التبريد وعدم تسريب الفريون وسلامة تصريف مياه المكثف، مع التزامنا بالصيانة الفورية في حال حدوث أي ملاحظة."
+                    "text": "نمنح عملاءنا ضماناً على سلامة التبريد وعدم تسريب الفريون وسلامة تصريف مياه المكثف، مع التزامنا بالصيانة الفورية في حال حدوث أي ملاحظة."
                 }
             },
             {
@@ -408,7 +407,7 @@
                     <div class="mt-6 p-4 gradient-banner rounded-lg border border-blue-200 text-center">
                         <span class="inline-block bg-blue-600 text-white text-xs font-bold px-2 py-0.5 rounded-full mb-2">عرض صيفي خاص</span>
                         <h3 class="text-base font-bold text-primary mb-1">أسعار مخصصة مع باقات نقل العفش</h3>
-                        <p class="text-xs text-gray-600 mb-3">حبس الفريون مجاناً وعناية فائقة وتعهد بالسلامةبرودة مثالية</p>
+                        <p class="text-xs text-gray-600 mb-3">حبس الفريون مجاناً وضمان برودة مثالية</p>
                         <a href="tel:+966500504024" class="block w-full bg-secondary text-white text-center py-2 px-3 rounded-lg hover:bg-secondaryDark transition font-bold text-sm mb-2 shadow">
                             <i class="fas fa-phone-alt ml-1"></i>0500504024
                         </a>
@@ -448,7 +447,7 @@
                             </div>
                             <div class="bg-white/10 backdrop-blur-md p-2.5 rounded-lg border border-white/20">
                                 <i class="fas fa-shield-halved text-secondary text-base mb-1 block"></i>
-                                <span>عناية فائقة وتعهد بالسلامةالتركيب والعزل</span>
+                                <span>ضمان التركيب والعزل</span>
                             </div>
                             <div class="bg-white/10 backdrop-blur-md p-2.5 rounded-lg border border-white/20">
                                 <i class="fas fa-percent text-secondary text-base mb-1 block"></i>
@@ -672,7 +671,7 @@
                             <li><strong>اللف الدائري الآمن:</strong> لف المواسير على شكل دوائر واسعة القطر لتجنب التواء الأنبوب الداخلي (Kink).</li>
                             <li><strong>لحام النحاس بالفضة:</strong> في حال الحاجة لتطويل المسافة، نقوم بعمل لحام هيدروجيني باستخدام سيخ الفضة والبودرة مع ضخ غاز النيتروجين لمنع تأكسد الماسورة من الداخل.</li>
                             <li><strong>العازل الحراري أرمالكس (Armaflex):</strong> تجديد العازل الأسود وشريط التيوبينج الأبيض لعزل الرطوبة وحماية الجدران من رشح المياه.</li>
-                            <li><strong>توفير نحاس أمريكي أصلي:</strong> نعتمد أنابيب نحاس مولر (Mueller) الأمريكية الأصلية والعناية فائقة وتعهد بالسلامة لكبرى مشاريع التكييف.</li>
+                            <li><strong>توفير نحاس أمريكي أصلي:</strong> نعتمد أنابيب نحاس مولر (Mueller) الأمريكية الأصلية والمعتمدة لكبرى مشاريع التكييف.</li>
                         </ul>
                     </section>
 
@@ -692,7 +691,7 @@
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-xs text-gray-600">
                             <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
                                 <h4 class="font-bold text-primary text-sm mb-1"><i class="fas fa-level-up text-secondary ml-1"></i> ضبط الميول بميزان الماء</h4>
-                                <p>تثبيت الوحدة الداخلية بميل خفيف ومحسوب نحو جهة التصريف لعناية فائقة وتعهد بالسلامةعدم احتباس المياه وتدفقها بسلاسة للخارج.</p>
+                                <p>تثبيت الوحدة الداخلية بميل خفيف ومحسوب نحو جهة التصريف لضمان عدم احتباس المياه وتدفقها بسلاسة للخارج.</p>
                             </div>
                             <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
                                 <h4 class="font-bold text-primary text-sm mb-1"><i class="fas fa-compress text-secondary ml-1"></i> تفريغ الهواء بالفاكيوم (Vacuum)</h4>
@@ -700,7 +699,7 @@
                             </div>
                             <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
                                 <h4 class="font-bold text-primary text-sm mb-1"><i class="fas fa-fire-flame-simple text-secondary ml-1"></i> فلير الصواميل المتقن (Flaring)</h4>
-                                <p>تشكيل شفة النحاس بزاوية 45 درجة بدقة باستخدام أداة الفلير لعناية فائقة وتعهد بالسلامةإحكام الربط ومنع أي تسريب مستقبلي للفريون.</p>
+                                <p>تشكيل شفة النحاس بزاوية 45 درجة بدقة باستخدام أداة الفلير لضمان إحكام الربط ومنع أي تسريب مستقبلي للفريون.</p>
                             </div>
                             <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
                                 <h4 class="font-bold text-primary text-sm mb-1"><i class="fas fa-temperature-arrow-down text-secondary ml-1"></i> فحص الأمبير والتبريد</h4>
@@ -729,7 +728,7 @@
                             </div>
                             <div class="p-4 bg-blue-50 border border-blue-200 rounded-xl">
                                 <h3 class="font-bold text-primary text-sm mb-1"><i class="fas fa-spray-can-sparkles text-blue-600 ml-1"></i> تعقيم مجاري الصرف والمروحة</h3>
-                                <p class="text-xs text-gray-600">تطهير حوض التصريف ومروحة السلندر (Blower) من الفطريات والروائح الكريهة لعناية فائقة وتعهد بالسلامةاستنشاق هواء نقي وصحي في بيتك الجديد.</p>
+                                <p class="text-xs text-gray-600">تطهير حوض التصريف ومروحة السلندر (Blower) من الفطريات والروائح الكريهة لضمان استنشاق هواء نقي وصحي في بيتك الجديد.</p>
                             </div>
                         </div>
                     </section>
@@ -755,7 +754,7 @@
                                     <tr>
                                         <th class="p-3 border border-gray-300">نوع الخدمة والجهاز</th>
                                         <th class="p-3 border border-gray-300">ما تشمله الخدمة</th>
-                                        <th class="p-3 border border-gray-300">العناية فائقة وتعهد بالسلامة</th>
+                                        <th class="p-3 border border-gray-300">الضمان</th>
                                         <th class="p-3 border border-gray-300">السعر التقديري</th>
                                     </tr>
                                 </thead>
@@ -769,13 +768,13 @@
                                     <tr class="hover:bg-gray-50 bg-gray-50/50">
                                         <td class="p-3 border border-gray-200 font-bold text-primary">تركيب مكيف سبليت في الموقع الجديد</td>
                                         <td class="p-3 border border-gray-200">تثبيت القواعد + ربط النحاس + فاكيوم واختبار</td>
-                                        <td class="p-3 border border-gray-200 text-green-700 font-bold">عناية فائقة وتعهد بالسلامةعدم تهريب</td>
+                                        <td class="p-3 border border-gray-200 text-green-700 font-bold">ضمان عدم تهريب</td>
                                         <td class="p-3 border border-gray-200 text-green-700 font-extrabold">120 - 160 ريال</td>
                                     </tr>
                                     <tr class="hover:bg-gray-50">
                                         <td class="p-3 border border-gray-200 font-bold text-primary">باقة فك ونقل وتركيب سبليت كاملة</td>
                                         <td class="p-3 border border-gray-200">فك + نقل بسيارة مغلقة + تركيب وتشغيل</td>
-                                        <td class="p-3 border border-gray-200 text-green-700 font-bold">شامل العناية فائقة وتعهد بالسلامة</td>
+                                        <td class="p-3 border border-gray-200 text-green-700 font-bold">شامل الضمان</td>
                                         <td class="p-3 border border-gray-200 text-green-700 font-extrabold">180 - 250 ريال</td>
                                     </tr>
                                     <tr class="hover:bg-gray-50 bg-gray-50/50">
@@ -939,11 +938,11 @@
 
                             <div class="border border-gray-200 rounded-xl overflow-hidden shadow-sm">
                                 <button type="button" class="faq-toggle w-full p-4 text-right font-bold text-primary bg-gray-50 flex justify-between items-center hover:bg-gray-100 transition">
-                                    <span>ما العناية فائقة وتعهد بالسلامةالذي تقدمونه بعد إعادة تركيب المكيف؟</span>
+                                    <span>ما الضمان الذي تقدمونه بعد إعادة تركيب المكيف؟</span>
                                     <i class="fas fa-chevron-down text-secondary text-sm transition-transform duration-300"></i>
                                 </button>
                                 <div class="faq-content p-4 text-sm text-gray-700 border-t border-gray-200 leading-relaxed">
-                                    نمنح عملاءنا ضماناً رسمياً معتمداً على سلامة التبريد وعدم تسريب الفريون وسلامة تصريف مياه المكثف، مع التزامنا بالصيانة الفورية في حال حدوث أي ملاحظة.
+                                    نمنح عملاءنا ضماناً على سلامة التبريد وعدم تسريب الفريون وسلامة تصريف مياه المكثف، مع التزامنا بالصيانة الفورية في حال حدوث أي ملاحظة.
                                 </div>
                             </div>
 
@@ -963,9 +962,9 @@
                     <section id="sec-contact" class="content-section text-center p-8 md:p-10 bg-slate-900 text-white rounded-2xl relative overflow-hidden">
                         <div class="relative z-10">
                             <span class="inline-block bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full mb-3">خدمة فورية ومضمونة</span>
-                            <h3 class="text-2xl md:text-3xl font-extrabold mb-3 text-white">انقل مكيفاتك مع عناية فائقة وتعهد بالسلامةسلامة الفريون والكمبروسر</h3>
+                            <h3 class="text-2xl md:text-3xl font-extrabold mb-3 text-white">انقل مكيفاتك مع ضمان سلامة الفريون والكمبروسر</h3>
                             <p class="text-gray-300 text-sm md:text-base max-w-xl mx-auto mb-6 leading-relaxed">
-                                فنيو تبريد متخصصون في خدمتك في جميع أحياء جدة. دقة في الفك، أمان في النقل، ضبط مثالي للتبريد، وضمان معتمد بسعر مناسب.
+                                فنيو تبريد متخصصون في خدمتك في جميع أحياء جدة. دقة في الفك، أمان في النقل، ضبط مثالي للتبريد، وضمان بسعر مناسب.
                             </p>
                             <div class="flex flex-wrap justify-center gap-4">
                                 <a href="tel:+966500504024" class="bg-secondary hover:bg-secondaryDark text-white font-bold px-8 py-3.5 rounded-full text-base transition shadow-xl flex items-center gap-2">

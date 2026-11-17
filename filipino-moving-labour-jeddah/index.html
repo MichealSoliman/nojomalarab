@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Google Analytics 4 + call/WhatsApp click tracking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-926DDSDZX2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-926DDSDZX2');
+    </script>
+    <script src="/assets/js/track.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -80,22 +89,12 @@
             "worstRating": "1",
             "ratingCount": "184"
         },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Saturday",
-                    "Sunday",
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday"
-                ],
-                "opens": "00:00",
-                "closes": "23:59"
-            }
-        ],
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
         "knowsAbout": [
             "نقل عفش عمالة فلبينية بجدة",
             "تغليف الأثاث الفاخر والتحف والمقتنيات الزجاجية",
@@ -248,10 +247,10 @@
             },
             {
                 "@type": "Question",
-                "name": "هل تقدمون عناية فائقة وتعهد بالسلامةاً رسمياً على سلامة الأثاث أثناء النقل؟",
+                "name": "هل تقدمون ضماناً على سلامة الأثاث أثناء النقل؟",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "نعم، نقدم عقداً رسمياً وعناية فائقة تتعهد يلتزم بسلامة جميع المنقولات وخلوها من أي خدش أو كسر، مع التعويض الفوري في حال حدوث أي ضرر لا قدر الله."
+                    "text": "نعم، نلتزم بسلامة جميع المنقولات وخلوها من أي خدش أو كسر، مع التعويض الفوري في حال حدوث أي ضرر لا قدر الله."
                 }
             },
             {
@@ -401,7 +400,7 @@
                         <li><a href="#sec-areas" class="nav-item block py-2 px-3 rounded-lg text-gray-700">أحياء جدة المشمولة بالخدمة</a></li>
                         <li><a href="#sec-tips" class="nav-item block py-2 px-3 rounded-lg text-gray-700">نصائح ذهبية لترحيل الأثاث</a></li>
                         <li><a href="#faq" class="nav-item block py-2 px-3 rounded-lg text-gray-700 font-bold text-primary">الأسئلة الشائعة (FAQ)</a></li>
-                        <li><a href="#sec-contact" class="nav-item block py-2 px-3 rounded-lg text-gray-700 font-bold text-secondary">حجز الطاقم وعقد العناية فائقة وتعهد بالسلامة</a></li>
+                        <li><a href="#sec-contact" class="nav-item block py-2 px-3 rounded-lg text-gray-700 font-bold text-secondary">حجز الطاقم وعقد الضمان</a></li>
                     </ul>
                     <div class="mt-6 p-4 gradient-banner rounded-lg border border-secondary border-opacity-30 text-center">
                         <span class="inline-block bg-secondary text-white text-xs font-bold px-2 py-0.5 rounded-full mb-2">عرض محدود</span>
@@ -481,7 +480,7 @@
                             </h2>
                         </div>
                         <p class="text-gray-700 leading-relaxed mb-4 text-base">
-                            يحظى خيار الاستعانة بـ <strong>عمالة فلبينية لنقل العفش بجدة</strong> بإقبال واسع وثقة بالغة من العائلات وسكان الفلل والمجمعات السكنية الراقية. فالنقل ليس مجرد حمل وتنزيل للصناديق، بل هو عملية هندسية تتطلب أقصى درجات التركيز، اللباقة، والعناية الفائقة بأدق التفاصيل لعناية فائقة وتعهد بالسلامةعدم تعرض قطع الأثاث الثمينة، الديكورات الجدارية، أو الأرضيات الرخامية لأي أذى.
+                            يحظى خيار الاستعانة بـ <strong>عمالة فلبينية لنقل العفش بجدة</strong> بإقبال واسع وثقة بالغة من العائلات وسكان الفلل والمجمعات السكنية الراقية. فالنقل ليس مجرد حمل وتنزيل للصناديق، بل هو عملية هندسية تتطلب أقصى درجات التركيز، اللباقة، والعناية الفائقة بأدق التفاصيل لضمان عدم تعرض قطع الأثاث الثمينة، الديكورات الجدارية، أو الأرضيات الرخامية لأي أذى.
                         </p>
                         <p class="text-gray-700 leading-relaxed mb-4 text-base">
                             في <a href="https://nojomalarab.com/" class="text-secondary font-bold hover:underline">شركة نجوم العرب لنقل العفش بجدة</a>، وفرنا كادراً مخصصاً من العمالة الفلبينية المتمرسة التي خضعت لتدريبات مكثفة على أساليب الحزم والتغليف العالمية وتقنيات المناولة الآمنة، متسلحين بأحدث معدات الرفع وسيارات <a href="https://nojomalarab.com/furniture-transport-trucks-in-jeddah/" class="text-secondary font-bold hover:underline">دينا نقل عفش بجدة</a> المغلقة بالكامل لعزل الأثاث عن الغبار، حرارة الصيف، ورطوبة ساحل البحر الأحمر.
@@ -533,7 +532,7 @@
                                 </div>
                                 <h3 class="font-bold text-primary text-lg mb-2">حماية الجدران والأرضيات</h3>
                                 <p class="text-sm text-gray-600 leading-relaxed">
-                                    استخدام واقيات الزوايا والفرش الواقي للأرضيات الباركيه والرخام لعناية فائقة وتعهد بالسلامةعدم حدوث أي خدش أثناء حمل الأثاث الثقيل.
+                                    استخدام واقيات الزوايا والفرش الواقي للأرضيات الباركيه والرخام لضمان عدم حدوث أي خدش أثناء حمل الأثاث الثقيل.
                                 </p>
                             </div>
 
@@ -641,7 +640,7 @@
                                 <i class="fas fa-box-open text-xl"></i>
                             </div>
                             <h2 class="text-2xl font-bold text-primary">
-                                إتقان فن التغليف: مواد الحماية العناية فائقة وتعهد بالسلامة مع الطاقم الفلبيني
+                                إتقان فن التغليف: مواد الحماية المعتمدة مع الطاقم الفلبيني
                             </h2>
                         </div>
                         <p class="text-gray-700 leading-relaxed mb-4">
@@ -759,7 +758,7 @@
                                 <span class="absolute -right-[33px] top-0 w-6 h-6 rounded-full bg-secondary text-white text-xs flex items-center justify-center font-bold">1</span>
                                 <h3 class="font-bold text-primary text-lg mb-1">المعاينة وتوزيع الأدوار</h3>
                                 <p class="text-sm text-gray-600">
-                                    يقوم المشرف فور وصوله بفحص الموقع، وتوزيع المهام بين فنيي الفك، ومختصي التغليف، وفريق الترتيب لعناية فائقة وتعهد بالسلامةالعمل التزامني السريع.
+                                    يقوم المشرف فور وصوله بفحص الموقع، وتوزيع المهام بين فنيي الفك، ومختصي التغليف، وفريق الترتيب لضمان العمل التزامني السريع.
                                 </p>
                             </div>
 
@@ -1026,11 +1025,11 @@
 
                             <div class="border border-gray-200 rounded-xl overflow-hidden shadow-sm">
                                 <button type="button" class="faq-toggle w-full p-4 text-right font-bold text-primary bg-gray-50 flex justify-between items-center hover:bg-gray-100 transition">
-                                    <span>هل تقدمون عناية فائقة وتعهد بالسلامةاً رسمياً على سلامة الأثاث أثناء النقل؟</span>
+                                    <span>هل تقدمون ضماناً على سلامة الأثاث أثناء النقل؟</span>
                                     <i class="fas fa-chevron-down text-secondary text-sm transition-transform duration-300"></i>
                                 </button>
                                 <div class="faq-content p-4 text-sm text-gray-700 border-t border-gray-200 leading-relaxed">
-                                    نعم، نقدم عقداً رسمياً وعناية فائقة تتعهد يلتزم بسلامة جميع المنقولات وخلوها من أي خدش أو كسر، مع التعويض الفوري في حال حدوث أي ضرر لا قدر الله.
+                                    نعم، نلتزم بسلامة جميع المنقولات وخلوها من أي خدش أو كسر، مع التعويض الفوري في حال حدوث أي ضرر لا قدر الله.
                                 </div>
                             </div>
 
@@ -1052,7 +1051,7 @@
                             <span class="inline-block bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full mb-3">حجز سريع ومباشر</span>
                             <h3 class="text-2xl md:text-3xl font-extrabold mb-3 text-white">انقل منزلك في جدة بهدوء تام وأعلى درجات الرقي</h3>
                             <p class="text-gray-300 text-sm md:text-base max-w-xl mx-auto mb-6 leading-relaxed">
-                                طاقم عمالة فلبينية محترف وفنيون متخصصون جاهزون لخدمتك في جميع أحياء ومخططات جدة مع عناية فائقة وتعهد بالسلامة وخصم 30%.
+                                طاقم عمالة فلبينية محترف وفنيون متخصصون جاهزون لخدمتك في جميع أحياء ومخططات جدة مع ضمان شامل وخصم 30%.
                             </p>
                             <div class="flex flex-wrap justify-center gap-4">
                                 <a href="tel:+966500504024" class="bg-secondary hover:bg-secondaryDark text-white font-bold px-8 py-3.5 rounded-full text-base transition shadow-xl flex items-center gap-2">

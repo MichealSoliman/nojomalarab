@@ -8,6 +8,19 @@ RewriteEngine On
 RewriteBase /
 
 # ==========================================
+# 0. قفل المجلدات الداخلية (تقارير وسكربتات وملفات تطوير)
+# ملاحظة: /components/ و /assets/ و /dist/ تبقى مفتوحة لأن الموقع يحمّل منها
+# ==========================================
+RewriteRule ^(audit|scripts|src|node_modules|\.vscode|\.git)(/|$) - [F,L]
+
+# مكوّن الفوتر: مسموح لجوجل يقراه عشان يعرض الصفحات، بس مايتأرشفش كصفحة لوحده
+<IfModule mod_headers.c>
+    <If "%{REQUEST_URI} =~ m#^/components/#">
+        Header set X-Robots-Tag "noindex, follow"
+    </If>
+</IfModule>
+
+# ==========================================
 # 1. إجبار بروتوكول HTTPS
 # ==========================================
 RewriteCond %{HTTPS} off
@@ -101,6 +114,16 @@ RewriteRule ^(.+?)/?$ $1/index.html [L]
 # 9. حماية الملفات الحساسة
 # ==========================================
 <FilesMatch "^(\.htaccess|\.env|composer\.(json|lock)|package(-lock)?\.json)$">
+    Require all denied
+</FilesMatch>
+
+# ملفات الخطط والتقارير والنسخ الاحتياطية (csv / md / json / backup / bak)
+<FilesMatch "\.(csv|md|json|bak|log)$|\.backup|backup_">
+    Require all denied
+</FilesMatch>
+
+# ملفات إعداد البناء والسكربتات في جذر الموقع
+<FilesMatch "^(postcss\.config|tailwind\.config|update_sitemap)\.js$">
     Require all denied
 </FilesMatch>
 

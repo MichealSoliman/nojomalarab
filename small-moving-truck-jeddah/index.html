@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Google Analytics 4 + call/WhatsApp click tracking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-926DDSDZX2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-926DDSDZX2');
+    </script>
+    <script src="/assets/js/track.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -80,22 +89,12 @@
             "worstRating": "1",
             "ratingCount": "185"
         },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Saturday",
-                    "Sunday",
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday"
-                ],
-                "opens": "00:00",
-                "closes": "23:59"
-            }
-        ],
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
         "knowsAbout": [
             "ونيت نقل عفش بجدة للمشاوير السريعة",
             "دينا صغيرة لنقل الغرف المفردة وسكن العزاب",
@@ -767,7 +766,7 @@
                             </h2>
                         </div>
                         <p class="text-gray-700 leading-relaxed mb-4">
-                            تنتشر سيارات الونيت والدينات الصغيرة في مختلف أحياء جدة لتقليل وقت الانتظار وعناية فائقة وتعهد بالسلامةالوصول السريع:
+                            تنتشر سيارات الونيت والدينات الصغيرة في مختلف أحياء جدة لتقليل وقت الانتظار وضمان الوصول السريع:
                         </p>
 
                         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 text-center text-xs">

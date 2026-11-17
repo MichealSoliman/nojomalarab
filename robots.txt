@@ -1,8 +1,9 @@
 User-agent: *
 Allow: /
 
-# Disallow internal components, source dependencies, and scripts
-Disallow: /components/
+# /components/ must stay crawlable: the site footer is loaded from it via JavaScript,
+# and Google needs it to render the footer links. It is kept out of the index
+# with an X-Robots-Tag: noindex header in .htaccess instead.
 Disallow: /node_modules/
 Disallow: /scripts/
 
