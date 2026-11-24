@@ -14,7 +14,7 @@
   - التأكد من قراءة Googlebot لنسخة الهاتف المحمول (Mobile Smartphone Crawler).
 - [ ] **مراجعة الكلمات والظهور (Search Performance):**
   - ضبط الفلتر الجغرافي: الدولة = المملكة العربية السعودية (`Saudi Arabia`).
-  - رصد الكلمات الصاعدة وتحديث أرقام النقرات ومتوسط الترتيب في [tracking-sheet.csv](file:///c:/Users/HP/Desktop/my-work/day-1/nojomalarab/tracking-sheet.csv).
+  - رصد الكلمات الصاعدة: صدّر تقرير الأداء (آخر 3 أشهر) وقارنه بالتصدير السابق لمتابعة النقرات ومتوسط الترتيب.
   - تحديد الكلمات التي تقع بين المراكز 8 إلى 20 لتحسين روابطها الداخلية.
 
 ---
@@ -38,6 +38,6 @@
 
 ## 4. فحص الأداء وصحة الروابط (Monthly Health Check)
 
-- [ ] تشغيل سكربت فحص الروابط: `python scripts/check-links.py` والتأكد من بقاء النتيجة صفر مفقود.
-- [ ] تشغيل سكربت العناوين والـ Canonical: `python scripts/check-head.py`.
-- [ ] تشغيل فحص البيانات المنظمة: `python scripts/validate-jsonld.py`.
+- [ ] في Search Console: تقرير «الصفحات» والتأكد من عدم وجود صفحات «لم يتم العثور عليها (404)» جديدة.
+- [ ] اختبار صفحة عشوائية في [Rich Results Test](https://search.google.com/test/rich-results) للتأكد من سلامة البيانات المنظمة.
+- [ ] اختبار سرعة الرئيسية وصفحة الدينا على [PageSpeed Insights](https://pagespeed.web.dev/) من الموبايل.

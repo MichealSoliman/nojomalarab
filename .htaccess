@@ -52,13 +52,21 @@ RewriteRule ^(.*)$ https://nojomalarab.com/$1/ [R=301,L]
 # ==========================================
 # 5. عمليات إعادة التوجيه 301 المحددة
 # ==========================================
-# عمليات إعادة توجيه الدفعة الثانية (دمج الصفحات المكررة)
-Redirect 301 /carpenter-furniture-disassembly-assembly-jeddah/ https://nojomalarab.com/furniture-disassembly-and-reassembly-in-jeddah/
-Redirect 301 /intercity-furniture-moving-from-jeddah/ https://nojomalarab.com/intercity-moving/
+# (RewriteRule بدل Redirect: لأن Redirect لم يكن يعمل على مسار المدونة في الاستضافة)
+# دمج الصفحات المكررة
+RewriteRule ^carpenter-furniture-disassembly-assembly-jeddah/?$ https://nojomalarab.com/furniture-disassembly-and-reassembly-in-jeddah/ [R=301,L]
+RewriteRule ^intercity-furniture-moving-from-jeddah/?$ https://nojomalarab.com/intercity-moving/ [R=301,L]
+# مقال قديم كان ينافس صفحة «أفضل شركة نقل عفش بجدة»
+RewriteRule ^blogs/the-best-furniture-moving-company-in-jeddah/?$ https://nojomalarab.com/best-furniture-moving-company-jeddah/ [R=301,L]
+# رابط قديم ما زال يظهر في Search Console (404) -> الرئيسية
+RewriteRule ^furniture-moving-in-jeddah/?$ https://nojomalarab.com/ [R=301,L]
+# رابط قديم لصفحة غير موجودة -> فهرس الأحياء
+RewriteRule ^furniture-moving-across-jeddah.?s-neighborhoods-and-districts/?$ https://nojomalarab.com/areas/ [R=301,L]
 
-# معالجة افتراس الكلمة المفتاحية لمقال المدونة وتوجيهه لصفحة الخدمة المستهدفة
-Redirect 301 /blogs/the-best-furniture-moving-company-in-jeddah/ https://nojomalarab.com/best-furniture-moving-company-jeddah/
-Redirect 301 "/furniture-moving-across-jeddah's-neighborhoods-and-districts/" https://nojomalarab.com/furniture-moving-across-jeddahs-neighborhoods-and-districts/
+# صفحات قانونية: الرابط الرسمي بشرطة مائلة، والملف الفعلي .html
+RewriteCond %{THE_REQUEST} \s/+(privacy-policy|terms)\.html[\s?] [NC]
+RewriteRule ^(privacy-policy|terms)\.html$ https://nojomalarab.com/$1/ [R=301,L]
+RewriteRule ^(privacy-policy|terms)/$ $1.html [L]
 
 # ==========================================
 # 6. تشغيل index.html تلقائياً داخل أي مجلد
@@ -123,7 +131,7 @@ RewriteRule ^(.+?)/?$ $1/index.html [L]
 </FilesMatch>
 
 # ملفات إعداد البناء والسكربتات في جذر الموقع
-<FilesMatch "^(postcss\.config|tailwind\.config|update_sitemap)\.js$">
+<FilesMatch "^(postcss\.config|tailwind\.config)\.js$">
     Require all denied
 </FilesMatch>
 

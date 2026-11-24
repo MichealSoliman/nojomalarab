@@ -7,6 +7,8 @@
  */
 (function () {
   function sectionOf(el) {
+    if (el.closest('#mobile-cta-bar')) return 'mobile_bar';
+    if (el.closest('.fixed.bottom-6')) return 'floating_button';
     if (el.closest('header, nav')) return 'header';
     if (el.closest('footer, #global-site-footer')) return 'footer';
     var s = el.closest('section[id], [id]');

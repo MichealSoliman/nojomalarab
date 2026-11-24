@@ -6,8 +6,7 @@
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
     "watch:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
-    "sync:footer": "node scripts/sync-footer.js",
-    "build": "npm run sync:footer && npm run build:css"
+    "build": "npm run build:css"
   },
   "keywords": [],
   "author": "",

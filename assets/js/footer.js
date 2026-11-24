@@ -18,6 +18,12 @@
 
         if (!target) return;
 
+        // Footer already inlined in the HTML by scripts/sync-footer.js -> no fetch needed
+        if (target.querySelector('footer')) {
+            updateYear(target);
+            return;
+        }
+
         // Try to fetch from root first, then fallback to relative if needed
         var candidateUrls = [
             '/components/footer.html',
