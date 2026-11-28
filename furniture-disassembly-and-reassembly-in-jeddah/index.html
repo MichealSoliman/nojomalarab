@@ -73,84 +73,91 @@
 <!-- MovingCompany / LocalBusiness Schema -->
 <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "MovingCompany",
-        "@id": "https://nojomalarab.com/#movingcompany",
-        "name": "نجوم العرب لنقل العفش بجدة",
-        "url": "https://nojomalarab.com/furniture-disassembly-and-reassembly-in-jeddah/",
-        "image": "https://nojomalarab.com/assets/img/furniture-disassembly-and-reassembly-in-jeddah.webp",
-        "logo": "https://nojomalarab.com/assets/img/og-image.webp",
-        "telephone": "+966500504024",
-        "priceRange": "$$",
-        "knowsAbout": [
-            "فك وتركيب العفش بجدة",
-            "فك وتركيب غرف النوم الكلاسيكية والمودرن بجدة",
-            "فك وتركيب أثاث ايكيا IKEA بدقة ومفاتيح ألن الأصلية",
-            "فك وتركيب المطابخ الخشبية والألوميتال والخشمونيوم",
-            "فك وتركيب الدواليب الكبيرة والسحاب وأبواب الدواليب",
-            "فك وتركيب الكنب والمجالس والأثاث المكتبي بجدة"
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "@id": "https://nojomalarab.com/#movingcompany",
+      "name": "نجوم العرب لنقل العفش بجدة",
+      "url": "https://nojomalarab.com/furniture-disassembly-and-reassembly-in-jeddah/",
+      "image": "https://nojomalarab.com/assets/img/furniture-disassembly-and-reassembly-in-jeddah.webp",
+      "logo": "https://nojomalarab.com/assets/img/og-image.webp",
+      "telephone": "+966500504024",
+      "priceRange": "$$",
+      "knowsAbout": [
+        "فك وتركيب العفش بجدة",
+        "فك وتركيب غرف النوم الكلاسيكية والمودرن بجدة",
+        "فك وتركيب أثاث ايكيا IKEA بدقة ومفاتيح ألن الأصلية",
+        "فك وتركيب المطابخ الخشبية والألوميتال والخشمونيوم",
+        "فك وتركيب الدواليب الكبيرة والسحاب وأبواب الدواليب",
+        "فك وتركيب الكنب والمجالس والأثاث المكتبي بجدة"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "خدمات فك وتركيب العفش بجدة",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "فك وتركيب غرف النوم بجدة"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "فك وتركيب المطابخ بجدة"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "فك وتركيب أثاث ايكيا بجدة"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "فك وتركيب الدواليب والأثاث المكتبي بجدة"
+            }
+          }
+        ]
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "جدة",
+        "sameAs": "https://ar.wikipedia.org/wiki/جدة"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "حي مشرفة – شارع الصحافة – خلف مرور الصحافة",
+        "addressLocality": "جدة",
+        "addressRegion": "منطقة مكة المكرمة",
+        "addressCountry": "SA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 21.543333,
+        "longitude": 39.172779
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
         ],
-        "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "خدمات فك وتركيب العفش بجدة",
-            "itemListElement": [
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "فك وتركيب غرف النوم بجدة"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "فك وتركيب المطابخ بجدة"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "فك وتركيب أثاث ايكيا بجدة"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "فك وتركيب الدواليب والأثاث المكتبي بجدة"
-                    }
-                }
-            ]
-        },
-        "areaServed": {
-            "@type": "City",
-            "name": "جدة",
-            "sameAs": "https://ar.wikipedia.org/wiki/جدة"
-        },
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "شارع الصحافة، حي مشرفة",
-            "addressLocality": "جدة",
-            "addressRegion": "مكة المكرمة",
-            "postalCode": "23336",
-            "addressCountry": "SA"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 21.543333,
-            "longitude": 39.172779
-        },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-            "opens": "00:00",
-            "closes": "23:59"
-        },
-        "description": "شركة نجوم العرب متخصصة في تقديم خدمات فك وتركيب العفش بجدة، بأيدي نجارين محترفين لفك وتركيب غرف النوم، أثاث ايكيا، المطابخ، والدواليب، مع خيارات التغليف والنقل."
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "description": "شركة نجوم العرب متخصصة في تقديم خدمات فك وتركيب العفش بجدة، بأيدي نجارين محترفين لفك وتركيب غرف النوم، أثاث ايكيا، المطابخ، والدواليب، مع خيارات التغليف والنقل."
     }
-    </script>
+</script>
 <!-- Service Schema -->
 <script type="application/ld+json">
     {
@@ -1676,7 +1683,7 @@
 </div>
 <!-- 23. Footer Section -->
 <!-- Global Footer Component (Loaded from /components/footer.html) -->
-<div id="site-footer"><!-- FOOTER:START (generated by scripts/sync-footer.js — edit components/footer.html) -->
+<div id="site-footer"><!-- FOOTER:START (inlined copy of components/footer.html) -->
 <!-- ========== GLOBAL MEGA FOOTER COMPONENT ========== -->
 <footer id="global-site-footer" class="text-white pt-16 pb-8" style="background: linear-gradient(180deg, #071526 0%, #0a2540 50%, #05111f 100%); background-color: #0a2540; border-top: 4px solid #f59e0b;">
     <div class="container mx-auto px-4 md:px-8 lg:px-12">
@@ -1852,6 +1859,12 @@
                             class="transition-colors duration-200 flex items-center gap-1.5 hover:text-orange-400" style="color: #cbd5e1;"><i class="fas fa-map-pin text-[9px]" style="color: #f59e0b;"></i><span>نقل عفش حي الصفا</span></a></li>
                     <li><a href="/areas/furniture-moving-in-hayu-alshati-jeddah/"
                             class="transition-colors duration-200 flex items-center gap-1.5 hover:text-orange-400" style="color: #cbd5e1;"><i class="fas fa-map-pin text-[9px]" style="color: #f59e0b;"></i><span>نقل عفش حي الشاطئ</span></a></li>
+                    <li><a href="/areas/furniture-moving-hayu-mushrifah/"
+                            class="transition-colors duration-200 flex items-center gap-1.5 hover:text-orange-400" style="color: #cbd5e1;"><i class="fas fa-map-pin text-[9px]" style="color: #f59e0b;"></i><span>نقل عفش حي مشرفة</span></a></li>
+                    <li><a href="/areas/furniture-moving-hayu-alfalah/"
+                            class="transition-colors duration-200 flex items-center gap-1.5 hover:text-orange-400" style="color: #cbd5e1;"><i class="fas fa-map-pin text-[9px]" style="color: #f59e0b;"></i><span>نقل عفش حي الفلاح</span></a></li>
+                    <li><a href="/areas/furniture-moving-hayu-almurjan/"
+                            class="transition-colors duration-200 flex items-center gap-1.5 hover:text-orange-400" style="color: #cbd5e1;"><i class="fas fa-map-pin text-[9px]" style="color: #f59e0b;"></i><span>نقل عفش حي المرجان</span></a></li>
                     <li class="pt-1"><a href="/areas/"
                             class="font-bold hover:underline transition-colors flex items-center gap-1.5" style="color: #f59e0b;"><i class="fas fa-arrow-left text-[10px]"></i><span>فهرس كافة أحياء جدة</span></a></li>
                 </ul>
