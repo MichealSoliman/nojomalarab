@@ -85,6 +85,30 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+    <!-- SITE-STYLE: same font + brand colors as the rest of the site -->
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .sticky-sidebar { position: sticky; top: 100px; }
+        .content-section { scroll-margin-top: 100px; }
+        .hero-pattern { background: linear-gradient(135deg, #0a1a2f 0%, #1a3a5c 50%, #0a1a2f 100%); }
+        .nav-item { transition: all 0.3s ease; border-right: 4px solid transparent; }
+        .nav-item:hover,
+        .nav-item.active { background-color: rgba(255, 165, 0, 0.1); border-right-color: #f59e0b; color: #f59e0b; }
+        .text-primary { color: #0a1a2f; }
+        .text-secondary { color: #f59e0b; }
+        .bg-primary { background-color: #0a1a2f; }
+        .bg-secondary { background-color: #f59e0b; }
+        .bg-secondaryDark { background-color: #d97706; }
+        .hover\:bg-secondaryDark:hover { background-color: #d97706; }
+        .hover\:text-secondary:hover { color: #f59e0b; }
+        .hover\:text-primary:hover { color: #0a1a2f; }
+        .text-blue-100 { color: #dbeafe; }
+        .border-gray-150 { border-color: #eceef1; }
+        .prose p { margin-bottom: 1rem; line-height: 1.9; }
+    </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
     <!-- Skip Link for Accessibility -->
