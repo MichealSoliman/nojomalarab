@@ -278,7 +278,7 @@
                 </div>
                 <div class="flex flex-col">
                     <span
-                        class="text-xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent tracking-wide leading-tight">
+                        class="text-xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent tracking-wide leading-tight" style="background:none;color:#0a1a2f">
                         نجوم العرب
                     </span>
                     <span class="text-xs text-gray-500 font-medium leading-tight">
@@ -320,7 +320,7 @@
 
                 <!-- زر CTA مميز -->
                 <a href="#contact"
-                    class="mr-3 relative overflow-hidden bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white px-6 py-2.5 rounded-full transition-all duration-300 shadow-md hover:shadow-xl font-semibold text-sm group">
+                    class="mr-3 relative overflow-hidden bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white px-6 py-2.5 rounded-full transition-all duration-300 shadow-md hover:shadow-xl font-semibold text-sm group" style="background:linear-gradient(90deg,#f59e0b,#ea580c)">
                     <span class="relative z-10 flex items-center gap-2">
                         اتصل بنا
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none"
@@ -397,7 +397,7 @@
                 </a>
                 <div class="pt-2 mt-2 border-t border-gray-100">
                     <a href="#contact"
-                        class="block w-full bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white text-center py-3 rounded-xl font-semibold transition-all duration-300 shadow-md">
+                        class="block w-full bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white text-center py-3 rounded-xl font-semibold transition-all duration-300 shadow-md" style="background:linear-gradient(90deg,#f59e0b,#ea580c)">
                         اتصل بنا الآن
                     </a>
                 </div>
@@ -912,9 +912,9 @@
                             </div>
 
                             <button type="submit"
-                                class="group relative w-full bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-[1.02] hover:shadow-xl overflow-hidden">
+                                class="group relative w-full bg-gradient-to-r from-secondary to-orange-600 hover:from-orange-600 hover:to-secondary text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-[1.02] hover:shadow-xl overflow-hidden" style="background:linear-gradient(90deg,#f59e0b,#ea580c)">
                                 <span class="relative z-10 flex items-center justify-center gap-2">
-                                    إرسال الرسالة
+                                    إرسال الرسالة عبر واتساب
                                     <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none"
                                         stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -1029,7 +1029,7 @@
                                 <div class="flex-1">
                                     <p class="font-bold text-primary text-lg">ساعات العمل</p>
                                     <p class="text-gray-600">24 ساعة طوال أيام الأسبوع</p>
-                                    <p class="text-gray-500 text-sm">الجمعة: مغلق</p>
+                                    <p class="text-gray-500 text-sm">الجمعة: مفتوح 24 ساعة</p>
                                 </div>
                             </div>
                         </div>
@@ -1095,26 +1095,23 @@
                     }
 
                     // التحقق من رقم الهاتف (أرقام فقط)
-                    const phoneRegex = /^[\d\s\+\(\)\-]+$/;
+                    const phoneRegex = /^[\d٠-٩\s\+\(\)\-]+$/;
                     if (!phoneRegex.test(phone)) {
                         feedback.innerHTML = '<span class="text-red-600">❌ الرجاء إدخال رقم هاتف صحيح</span>';
                         setTimeout(() => { feedback.innerHTML = ''; }, 3000);
                         return;
                     }
 
-                    // محاكاة إرسال البيانات
-                    feedback.innerHTML = '<span class="text-secondary">📤 جاري إرسال رسالتك...</span>';
-                    feedback.style.color = '#f39c12';
-
-                    setTimeout(() => {
-                        feedback.innerHTML = '<span class="text-green-600">✅ تم إرسال رسالتك بنجاح! سنتصل بك قريباً</span>';
-                        feedback.style.color = '#10b981';
-                        contactForm.reset();
-
-                        setTimeout(() => {
-                            feedback.innerHTML = '';
-                        }, 5000);
-                    }, 1500);
+                    // إرسال الرسالة عبر واتساب
+                    const msg = 'مرحباً نجوم العرب،\n' +
+                        '- الاسم: ' + name + '\n' +
+                        '- الجوال: ' + phone + '\n' +
+                        (email ? '- البريد: ' + email + '\n' : '') +
+                        '- الرسالة: ' + message;
+                    const waUrl = 'https://wa.me/966500504024?text=' + encodeURIComponent(msg);
+                    if (typeof window.gtag === 'function') window.gtag('event', 'click_whatsapp', { link_location: 'contact_form', page_path: location.pathname });
+                    if (!window.open(waUrl, '_blank')) window.location.href = waUrl;
+                    feedback.innerHTML = '<span class="text-green-600">فتحنا لك الواتساب، اضغط إرسال هناك لتصلنا رسالتك</span>';
                 });
 
                 // تأثيرات على الحقول عند التركيز
@@ -1858,10 +1855,6 @@
         // for about section text
         document.querySelector('#about .animate-on-scroll').classList.add('show');
 
-        // ---------- CONTACT FORM (prevent default + mock) ----------
-        const form = document.getElementById('contactForm');
-        const feedback = document.getElementById('formFeedback');
-        form.addEventListener('submit', (e) => { e.preventDefault(); const name = document.getElementById('name').value; if (name) feedback.innerText = `شكراً ${name}، تم استلام رسالتنا وسنرد عليك قريباً.`; else feedback.innerText = 'الرجاء ملء جميع الحقول'; setTimeout(() => feedback.innerText = '', 3000); form.reset(); });
 
         // Add scroll reveal for all service cards and sections
         const scrollElements = document.querySelectorAll('#services .group, #whyus .bg-white, .faq-item');
